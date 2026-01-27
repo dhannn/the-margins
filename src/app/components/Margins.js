@@ -9,7 +9,7 @@ export default function Margins({ time, children }) {
       animate={{ opacity: 1 }}
       transition={{ duration: 1 }}
       >
-      <div className="space-y-8 text-lg leading-8 text-justify">
+      <div className="space-y-8 text-lg leading-8 text-justify text-[#555]">
         {children}
       </div>
     </motion.div>
